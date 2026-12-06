@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Bhairavi Projects — Architecture, Interiors &amp; Turnkey Homes</title>
+  <meta name="description" content="Bhairavi Projects designs and builds homes end to end — architecture, structure, interiors, landscape and every fixture in between." />
+  <meta name="theme-color" content="#efe9dd" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230b0c0e'/%3E%3Cpath d='M20 46V18h14a8 8 0 0 1 0 16H20m14 0a6 6 0 0 1 0 12H20' fill='none' stroke='%23c9a46a' stroke-width='4'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <!-- ============ LOADER ============ -->
+  <div id="loader">
+    <div class="loader-inner">
+      <svg class="loader-mark" viewBox="0 0 120 120" aria-hidden="true">
+        <rect x="10" y="10" width="100" height="100" class="lm-frame" />
+        <path d="M40 92V28h26a16 16 0 0 1 0 32H40m26 0a16 16 0 0 1 0 32H40" class="lm-b" />
+        <path d="M10 60h20M90 60h20M60 10v12M60 98v12" class="lm-tick" />
+      </svg>
+      <div class="loader-word">BHAIRAVI <span>PROJECTS</span></div>
+      <div class="loader-bar"><i></i></div>
+      <div class="loader-meta"><span>Preparing the drawing</span><span class="loader-pct">000</span></div>
+    </div>
+  </div>
+
+  <!-- ============ WEBGL ============ -->
+  <canvas id="webgl"></canvas>
+  <div id="labels"></div>
+  <div class="scrim scrim-light"></div>
+  <div class="scrim scrim-dark"></div>
+  <div class="cursor"><i></i></div>
+
+  <!-- ============ HEADER ============ -->
+  <header class="nav">
+    <a href="#top" class="brand" data-scroll-to="0">
+      <svg viewBox="0 0 40 40" class="brand-mark" aria-hidden="true">
+        <rect x="1" y="1" width="38" height="38" />
+        <path d="M14 31V9h8a5.5 5.5 0 0 1 0 11h-8m8 0a5.5 5.5 0 0 1 0 11h-8" />
+      </svg>
+      <span class="brand-name">BHAIRAVI<b>PROJECTS</b></span>
+    </a>
+    <nav class="nav-links">
+      <a href="#journey" data-chapter="1">The Build</a>
+      <a href="#services">Services</a>
+      <a href="#process">Process</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-ghost nav-cta"><span>Start a project</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><i></i><i></i></button>
+  </header>
+
+  <div class="mmenu" aria-hidden="true">
+    <nav>
+      <a href="#journey" data-chapter="1"><span>01</span>The Build</a>
+      <a href="#services"><span>02</span>Services</a>
+      <a href="#process"><span>03</span>Process</a>
+      <a href="#contact"><span>04</span>Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-solid"><span>Start a project</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+  </div>
+
+  <!-- ============ HUD ============ -->
+  <aside class="hud" aria-hidden="true">
+    <ol class="hud-steps">
+      <li data-i="1"><span>01</span><em>Plan</em></li>
+      <li data-i="2"><span>02</span><em>Foundation</em></li>
+      <li data-i="3"><span>03</span><em>Structure</em></li>
+      <li data-i="4"><span>04</span><em>Envelope</em></li>
+      <li data-i="5"><span>05</span><em>Interiors</em></li>
+      <li data-i="6"><span>06</span><em>Details</em></li>
+      <li data-i="7"><span>07</span><em>Landscape</em></li>
+      <li data-i="8"><span>08</span><em>Handover</em></li>
+    </ol>
+  </aside>
+
+  <div class="status" aria-hidden="true">
+    <div class="status-row"><span class="dot"></span><span class="status-label">Build status</span></div>
+    <div class="status-stage">Stage <b class="st-num">00</b> / 08 — <b class="st-name">Drawing</b></div>
+    <div class="status-bar"><i></i></div>
+    <div class="status-pct"><b class="st-pct">0</b>% complete</div>
+  </div>
+
+  <div class="titleblock" aria-hidden="true">
+    <div class="tb-row tb-head"><span>Bhairavi Projects</span><span>A-101</span></div>
+    <div class="tb-row"><span>Project</span><b>Residence 01</b></div>
+    <div class="tb-row"><span>Drawing</span><b>Ground floor plan</b></div>
+    <div class="tb-row"><span>Scale</span><b>1 : 100</b></div>
+    <svg class="north" viewBox="0 0 40 40"><circle cx="20" cy="20" r="16"/><path d="M20 6l6 18h-12z"/><text x="20" y="38">N</text></svg>
+  </div>
+
+  <!-- ============ JOURNEY (scroll-driven 3D) ============ -->
+  <main id="top">
+    <section id="journey">
+      <article class="chapter chapter-hero" data-i="0">
+        <div class="chapter-inner">
+          <p class="eyebrow"><span class="line"></span>Architecture · Interiors · Turnkey build</p>
+          <h1 class="hero-title">
+            <span class="ln"><span>From the first line</span></span>
+            <span class="ln"><span>to the last <em>fixture.</em></span></span>
+          </h1>
+          <p class="hero-sub">Bhairavi Projects designs and delivers homes end to end: the plan, the structure, the interiors, and every tap and handle in between.</p>
+          <div class="hero-actions">
+            <a href="#journey" class="btn btn-solid" data-chapter="1"><span>Watch it get built</span><svg viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+            <a href="#contact" class="btn btn-ghost"><span>Talk to us</span></a>
+          </div>
+        </div>
+        <div class="scroll-hint"><span>Scroll to build</span><i></i></div>
+      </article>
+
+      <article class="chapter" data-i="1">
+        <div class="chapter-inner">
+          <p class="eyebrow"><b>01</b><span class="line"></span>The plan</p>
+          <h2>Every home starts as a <em>drawing.</em></h2>
+          <p>We start with how you live: where the morning light falls, how the family moves through the day, what needs privacy and what needs to open up. Then we draw it, to the centimetre.</p>
+          <ul class="chips"><li>Site study</li><li>Space planning</li><li>Vastu-aware layouts</li><li>Approvals</li></ul>
+        </div>
+      </article>
+
+      <article class="chapter" data-i="2">
+        <div class="chapter-inner">
+          <p class="eyebrow"><b>02</b><span class="line"></span>Foundation</p>
+          <h2>Grounded in <em>engineering.</em></h2>
+          <p>Soil investigation, structural design and a foundation sized for the house it carries. The part nobody sees is the part we check twice.</p>
+          <ul class="chips"><li>Soil testing</li><li>Structural design</li><li>Plinth &amp; footings</li></ul>
+        </div>
+      </article>
+
+      <article class="chapter" data-i="3">
+        <div class="chapter-inner">
+          <p class="eyebrow"><b>03</b><span class="line"></span>Structure</p>
+          <h2>The frame <em>rises.</em></h2>
+          <p>Columns, slabs and walls are modelled in 3D and coordinated before a single brick is laid. What you approve on screen is what gets built on site.</p>
+          <ul class="chips"><li>RCC frame</li><li>3D coordination</li><li>Quality audits</li></ul>
+        </div>
+      </article>
+
+      <article class="chapter" data-i="4">
+        <div class="chapter-inner">
+          <p class="eyebrow"><b>04</b><span class="line"></span>Envelope</p>
+          <h2>A facade with <em>character.</em></h2>
+          <p>Glass where you want light. Stone where you want shelter. Timber fins that take the edge off the afternoon sun and give the house its face.</p>
+          <ul class="chips"><li>Glazing</li><li>Stone cladding</li><li>Timber screens</li><li>Waterproofing</li></ul>
+        </div>
+      </article>
+
+      <article class="chapter" data-i="5">
+        <div class="chapter-inner">
+          <p class="eyebrow"><b>05</b><span class="line"></span>Interiors</p>
+          <h2>Interiors, designed <em>as one.</em></h2>
+          <p>We don't hand over an empty shell. Layout, furniture, lighting and finishes are designed together with the architecture, not added after it.</p>
+          <ul class="chips"><li>Furniture</li><li>Lighting design</li><li>Kitchens</li><li>Wardrobes</li></ul>
+        </div>
+      </article>
+
+      <article class="chapter" data-i="6">
+        <div class="chapter-inner">
+          <p class="eyebrow"><b>06</b><span class="line"></span>The details</p>
+          <h2>Down to the <em>last tap.</em></h2>
+          <p>The tap over the kitchen sink. The handle you reach for every morning. We specify, source and fit every one of them, so the whole house finishes to one standard.</p>
+          <div class="swatches">
+            <div class="sw"><i style="--c:linear-gradient(135deg,#e9cf98,#a77d3e)"></i><span>Brushed brass</span></div>
+            <div class="sw"><i style="--c:linear-gradient(135deg,#f4f1ec,#d8d2c8)"></i><span>Marble</span></div>
+            <div class="sw"><i style="--c:linear-gradient(135deg,#b08158,#6d4527)"></i><span>Oak</span></div>
+            <div class="sw"><i style="--c:linear-gradient(135deg,#6d665e,#35312d)"></i><span>Basalt</span></div>
+          </div>
+        </div>
+      </article>
+
+      <article class="chapter" data-i="7">
+        <div class="chapter-inner">
+          <p class="eyebrow"><b>07</b><span class="line"></span>Landscape</p>
+          <h2>The outside is <em>designed too.</em></h2>
+          <p>Lawns, decks, pools, planting and outdoor lighting, planned together with the house so inside and outside feel like one place.</p>
+          <ul class="chips"><li>Gardens</li><li>Pools &amp; decks</li><li>Outdoor lighting</li></ul>
+        </div>
+      </article>
+
+      <article class="chapter" data-i="8">
+        <div class="chapter-inner">
+          <p class="eyebrow"><b>08</b><span class="line"></span>Handover</p>
+          <h2>Then we hand you <em>the keys.</em></h2>
+          <p>One team, one contract, one point of accountability, from the first sketch to the evening you switch the lights on.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-solid"><span>Start your home</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- ============ CONTENT ============ -->
+    <div class="content">
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee-track">
+          <span>Architecture</span><i>✦</i><span>Structure</span><i>✦</i><span>Interiors</span><i>✦</i><span>Landscape</span><i>✦</i><span>Fixtures</span><i>✦</i><span>Turnkey</span><i>✦</i>
+          <span>Architecture</span><i>✦</i><span>Structure</span><i>✦</i><span>Interiors</span><i>✦</i><span>Landscape</span><i>✦</i><span>Fixtures</span><i>✦</i><span>Turnkey</span><i>✦</i>
+        </div>
+      </div>
+
+      <section id="services" class="section">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="line"></span>What we do</p>
+          <h2>One studio.<br/><em>Every trade.</em></h2>
+          <p class="lead">Most homes are built by a chain of separate contractors, each handing a problem to the next. We keep the whole chain in one team.</p>
+        </div>
+        <div class="services">
+          <article class="svc reveal"><span class="svc-n">01</span><h3>Architecture</h3><p>Concept, planning, elevations and approvals, built around your site and the way you live.</p><svg viewBox="0 0 48 48"><path d="M6 42h36M10 42V18l14-10 14 10v24M18 42V28h12v14"/></svg></article>
+          <article class="svc reveal"><span class="svc-n">02</span><h3>Structural engineering</h3><p>Foundations, frames and slabs designed in-house and coordinated with the architecture.</p><svg viewBox="0 0 48 48"><path d="M8 40h32M12 40V12M36 40V12M8 12h32M12 26h24M12 12l24 28M36 12L12 40"/></svg></article>
+          <article class="svc reveal"><span class="svc-n">03</span><h3>Interior design</h3><p>Layouts, joinery, furniture, lighting and finishes that belong to the architecture.</p><svg viewBox="0 0 48 48"><path d="M8 30h32v8H8zM12 30v-8a4 4 0 0 1 4-4h16a4 4 0 0 1 4 4v8M12 38v4M36 38v4"/></svg></article>
+          <article class="svc reveal"><span class="svc-n">04</span><h3>Turnkey construction</h3><p>Our own site teams build it, on a single schedule and a single contract.</p><svg viewBox="0 0 48 48"><path d="M6 42h36M10 42V22h28v20M10 32h28M24 22v20M16 22V12h16v10"/></svg></article>
+          <article class="svc reveal"><span class="svc-n">05</span><h3>Landscape</h3><p>Gardens, hardscape, pools and outdoor lighting, planned from day one.</p><svg viewBox="0 0 48 48"><path d="M24 42V24M24 24c-8 0-12-6-12-12 8 0 12 6 12 12zM24 30c6 0 10-5 10-10-6 0-10 5-10 10zM8 42h32"/></svg></article>
+          <article class="svc reveal"><span class="svc-n">06</span><h3>Fixtures &amp; furnishing</h3><p>Taps, handles, sanitaryware, appliances and furniture, specified, sourced and installed.</p><svg viewBox="0 0 48 48"><path d="M14 42h20M24 42V22M24 22h-6a6 6 0 0 1-6-6V10M24 22h10a4 4 0 0 0 4-4v-2M8 10h8"/></svg></article>
+        </div>
+      </section>
+
+      <section id="process" class="section">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="line"></span>How it works</p>
+          <h2>Five steps.<br/><em>One team.</em></h2>
+        </div>
+        <ol class="process">
+          <li class="reveal"><span>01</span><h4>Consult</h4><p>We visit the site and listen: your brief, budget and how your family lives.</p></li>
+          <li class="reveal"><span>02</span><h4>Design</h4><p>Plans, 3D walkthroughs and material boards, revised until it feels right.</p></li>
+          <li class="reveal"><span>03</span><h4>Engineer</h4><p>Structure, services and a detailed cost plan, frozen before work starts.</p></li>
+          <li class="reveal"><span>04</span><h4>Build</h4><p>Our site teams build it, with progress updates you can actually read.</p></li>
+          <li class="reveal"><span>05</span><h4>Handover</h4><p>Interiors installed, snag list cleared, keys handed over.</p></li>
+        </ol>
+      </section>
+
+      <section class="numbers section">
+        <!-- Placeholder figures: replace with Bhairavi Projects' real numbers -->
+        <div class="num reveal"><b data-count="120">0</b><sup>+</sup><span>Homes delivered</span></div>
+        <div class="num reveal"><b data-count="15">0</b><sup>yrs</sup><span>In practice</span></div>
+        <div class="num reveal"><b data-count="1">0</b><sup></sup><span>Contract, start to finish</span></div>
+        <div class="num reveal"><b data-count="100">0</b><sup>%</sup><span>Design done in-house</span></div>
+      </section>
+
+      <section id="contact" class="section contact">
+        <div class="contact-copy reveal">
+          <p class="eyebrow"><span class="line"></span>Start a project</p>
+          <h2>Let's draw<br/><em>your first line.</em></h2>
+          <p class="lead">Tell us a little about your plot and what you have in mind. We'll get back within two working days.</p>
+          <div class="contact-meta">
+            <div><span>Email</span><a href="mailto:hello@bhairaviprojects.com">hello@bhairaviprojects.com</a></div>
+            <div><span>Phone</span><a href="tel:+910000000000">+91 00000 00000</a></div>
+          </div>
+        </div>
+        <form class="form reveal" novalidate>
+          <label><span>Your name</span><input name="name" required autocomplete="name" /></label>
+          <label><span>Phone</span><input name="phone" required autocomplete="tel" /></label>
+          <label class="full"><span>Email</span><input name="email" type="email" autocomplete="email" /></label>
+          <label class="full"><span>What are we building?</span>
+            <select name="type">
+              <option>A new home, design to handover</option>
+              <option>Architecture &amp; design only</option>
+              <option>Interiors for an existing home</option>
+              <option>Renovation</option>
+            </select>
+          </label>
+          <label class="full"><span>Tell us about it</span><textarea name="msg" rows="3"></textarea></label>
+          <button class="btn btn-solid full" type="submit"><span>Send enquiry</span><svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <p class="form-note" role="status"></p>
+        </form>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-word" aria-hidden="true">BHAIRAVI</div>
+        <div class="footer-row">
+          <span>© <span class="yr"></span> Bhairavi Projects</span>
+          <span>Architecture · Interiors · Turnkey homes</span>
+          <a href="#top" data-scroll-to="0">Back to top ↑</a>
+        </div>
+      </footer>
+    </div>
+  </main>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
